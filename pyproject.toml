@@ -7,7 +7,12 @@ authors = [
     { name = "LukaMoraes", email = "LukaMoraes.lsee@gmail.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "ipykernel>=7.4.0",
+    "pandas>=3.1.2",
+    "requests>=2.34.2",
+    "streamlit>=1.68.0",
+]
 
 [project.scripts]
 secppipe = "secppipe:main"
