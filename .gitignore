@@ -5,6 +5,7 @@ build/
 dist/
 wheels/
 *.egg-info
-
+.agents/
+AGENTS.md
 # Virtual environments
 .venv

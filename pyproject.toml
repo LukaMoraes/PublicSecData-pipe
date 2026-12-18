@@ -10,6 +10,7 @@ requires-python = ">=3.13"
 dependencies = [
     "ipykernel>=7.4.0",
     "pandas>=3.1.2",
+    "pip>=26.3.1",
     "requests>=2.34.2",
     "sqlalchemy>=2.1.10",
     "streamlit>=1.68.0",
@@ -21,3 +22,8 @@ secppipe = "secppipe:main"
 [build-system]
 requires = ["uv_build>=0.13.7,<0.14.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+]
